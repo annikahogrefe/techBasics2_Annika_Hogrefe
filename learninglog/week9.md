@@ -1,4 +1,4 @@
-## LEARNING LOG WEEK 7
+## LEARNING LOG WEEK 9
 
 This week we learned how to use the soldering iron. I was pretty nervous because I'm usually clumsy and not very good at stuff like that and it also seemed a bit dangerous. But with Emma, Lena and Sirba it was such a fun and insightful group learing experience. Loved it :)
 
