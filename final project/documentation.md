@@ -1,4 +1,5 @@
-**06/12/2026:** For my Arduino project, I decided to create “Sound Waves” – an interactive LED light box that translates sound and music into visual patterns. The initial idea developed from my interest in combining technology with visual art and creating something aesthetically appealing without making the technical implementation too complicated.
+- **06/12/2026: Brainstorming and develpment of the final idea**
+   For my Arduino project, I decided to create “Sound Waves” – an interactive LED light box that translates sound and music into visual patterns. The initial idea developed from my interest in combining technology with visual art and creating something aesthetically appealing without making the technical implementation too complicated.
 
 After exploring different Arduino-based light installations and sound-reactive LED projects, I chose to build a rectangular box using translucent or frosted acrylic glass, with an LED strip inside and a microphone sensor to detect surrounding sounds. The Arduino will process the sound levels and translate them into changing colours, brightness and flowing light waves.
 
